@@ -53,6 +53,7 @@ export const me: Profile = {
     "77254", // Ferrari SF90 XX Stradale
     "77255", // Lightning McQueen
     "77256", // Time Machine from Back to the Future
+    "77260", // Fast & Furious Toyota Supra MK4
     "77261", // Ferrari 499P
     "77262", // Ken Block's 1965 Ford Mustang Hoonicorn RTR V1
     "77264", // Jaguar F-TYPE Project 7 & Land Rover Defender Classic
