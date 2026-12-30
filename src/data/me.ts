@@ -46,6 +46,7 @@ export const me: Profile = {
     "77239", // Porsche 911 GT3 RS
     "77240", // Bugatti Centodieci
     "77241", // 2 Fast 2 Furious Honda S2000
+    "77242", // Ferrari SF-24
     "77243", // Oracle Red Bull Racing RB20
     // 2026
     "77252", // APXGP Team Race Car
@@ -56,13 +57,12 @@ export const me: Profile = {
     "77260", // Fast & Furious Toyota Supra MK4
     "77261", // Ferrari 499P
     "77262", // Ken Block's 1965 Ford Mustang Hoonicorn RTR V1
+    "77263", // BMW M3 (E30)
     "77264", // Jaguar F-TYPE Project 7 & Land Rover Defender Classic
   ],
 
   // Sets you'd like next. They get a gold badge and their own tab in the garage.
   wishlist: [
-    "77263",
-    "77260",
     "77257",
     "77258",
   ],

@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   output: "export",
   // Images are pre-resized to WebP by `npm run images`.
   images: { unoptimized: true },
+  experimental: {
+    agentUpgrade: "security",
+  },
   turbopack: {
     rules: {
       "*.css": {
